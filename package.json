@@ -1,0 +1,20 @@
+{
+    "name": "geloky-distance-matrix",
+    "version": "1.0.0",
+    "description": "Geloky's Actor for the Apify Store: the driving distance and travel time from every origin to every destination, or within one list.",
+    "type": "module",
+    "main": "src/main.js",
+    "engines": {
+        "node": ">=22"
+    },
+    "dependencies": {
+        "apify": "^3.4.0"
+    },
+    "scripts": {
+        "start": "node src/main.js",
+        "test": "node --test test/*.test.mjs"
+    },
+    "homepage": "https://geloky.com",
+    "author": "Geloky <hello@geloky.com>",
+    "license": "MIT"
+}

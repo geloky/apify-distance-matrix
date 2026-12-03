@@ -1,0 +1,13 @@
+{
+    "actorOutputSchemaVersion": 1,
+    "title": "Distance Matrix results",
+    "description": "Every pair of an origin and a destination, with the distance and the travel time.",
+    "properties": {
+        "results": {
+            "type": "string",
+            "title": "Pairs",
+            "description": "One row per pair: the distance and the travel time by road, and the straight line.",
+            "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+        }
+    }
+}

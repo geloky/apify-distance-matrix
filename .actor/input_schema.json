@@ -1,0 +1,41 @@
+{
+    "title": "Distance Matrix",
+    "description": "Paste your origins and your destinations. Every origin gets the distance and the travel time to every destination.",
+    "type": "object",
+    "schemaVersion": 1,
+    "properties": {
+        "origins": {
+            "title": "Origins",
+            "type": "array",
+            "description": "Where the trips start, one per line: an address, like 6801 Industrial Rd, Springfield, VA, or a point written latitude,longitude, like 38.9044,-77.0643. Put a name before | if you like: Springfield depot | 6801 Industrial Rd, Springfield, VA.",
+            "editor": "stringList",
+            "prefill": ["Springfield depot | 6801 Industrial Rd, Springfield, VA 22151", "Landover depot | 8001 Ardwick Ardmore Rd, Landover, MD 20785"]
+        },
+        "destinations": {
+            "title": "Destinations",
+            "type": "array",
+            "description": "Where the trips end, one per line, written like the origins. Leave it empty to measure the origins within one list: each place to every other, both ways.",
+            "editor": "stringList",
+            "prefill": ["Georgetown store | 38.9044,-77.0643", "Navy Yard store | 38.8758,-77.0002", "Clarendon store | 38.8875,-77.0920"]
+        },
+        "travelMode": {
+            "title": "Travel mode",
+            "type": "string",
+            "description": "By car or on foot: the distance and the usual travel time of the fastest route by road, without live traffic. Straight line: as the crow flies, with no travel time.",
+            "editor": "select",
+            "enum": ["car", "walk", "straight"],
+            "enumTitles": ["Car", "Walking", "Straight line"],
+            "default": "car"
+        },
+        "units": {
+            "title": "Units",
+            "type": "string",
+            "description": "Miles or kilometers, for the distances.",
+            "editor": "select",
+            "enum": ["mi", "km"],
+            "enumTitles": ["Miles", "Kilometers"],
+            "default": "mi"
+        }
+    },
+    "required": ["origins"]
+}

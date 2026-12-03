@@ -1,0 +1,16 @@
+{
+    "actorSpecification": 1,
+    "name": "distance-matrix",
+    "title": "Distance Matrix",
+    "description": "The driving distance and travel time from every origin to every destination: depots to stores, offices to clients, or every place on a list to every other. Addresses or coordinates, worldwide, by car, on foot or in a straight line. $1.25 per 1,000 lookups.",
+    "version": "1.0",
+    "buildTag": "latest",
+    "minMemoryMbytes": 256,
+    "maxMemoryMbytes": 1024,
+    "input": "./input_schema.json",
+    "storages": {
+        "dataset": "./dataset_schema.json"
+    },
+    "output": "./output_schema.json",
+    "dockerfile": "./Dockerfile"
+}

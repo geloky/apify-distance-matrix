@@ -1,0 +1,33 @@
+{
+    "actorSpecification": 1,
+    "fields": {},
+    "views": {
+        "overview": {
+            "title": "Pairs",
+            "transformation": {
+                "fields": ["origin", "destination", "distance", "minutes", "units", "by_road", "straight_line", "mode", "origin_found_as", "destination_found_as", "origin_latitude", "origin_longitude", "destination_latitude", "destination_longitude", "note", "error"]
+            },
+            "display": {
+                "component": "table",
+                "properties": {
+                    "origin": { "label": "Origin", "format": "text" },
+                    "destination": { "label": "Destination", "format": "text" },
+                    "distance": { "label": "Distance", "format": "number" },
+                    "minutes": { "label": "Minutes", "format": "number" },
+                    "units": { "label": "Units", "format": "text" },
+                    "by_road": { "label": "By road", "format": "boolean" },
+                    "straight_line": { "label": "Straight line", "format": "number" },
+                    "mode": { "label": "Mode", "format": "text" },
+                    "origin_found_as": { "label": "Origin found as", "format": "text" },
+                    "destination_found_as": { "label": "Destination found as", "format": "text" },
+                    "origin_latitude": { "label": "Origin latitude", "format": "number" },
+                    "origin_longitude": { "label": "Origin longitude", "format": "number" },
+                    "destination_latitude": { "label": "Destination latitude", "format": "number" },
+                    "destination_longitude": { "label": "Destination longitude", "format": "number" },
+                    "note": { "label": "Note", "format": "text" },
+                    "error": { "label": "Error", "format": "text" }
+                }
+            }
+        }
+    }
+}
