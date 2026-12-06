@@ -108,6 +108,7 @@ Set a maximum cost per run in Apify, and the run stops before it. On Apify's fre
 - The Geloky API and MCP server for your own code and AI assistants: [geloky.com/help-api](https://geloky.com/help-api).
 - Geloky's other Actors: [Batch Geocoder](https://apify.com/geloky/batch-geocoder),
   [Distance Calculator](https://apify.com/geloky/distance-calculator),
-  [Nearest Location Finder](https://apify.com/geloky/nearest-location-finder) and
+  [Nearest Location Finder](https://apify.com/geloky/nearest-location-finder),
+  [US ZIP Code, County & City Lookup](https://apify.com/geloky/us-zip-code-county-city-lookup) and
   [ZIP Codes Within Radius](https://apify.com/geloky/zip-codes-within-radius).
 - Questions or a problem: [hello@geloky.com](mailto:hello@geloky.com).
